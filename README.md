@@ -45,6 +45,3 @@ The controller follows a fixed priority order: safety interlock, then ambulance 
 | SABARIANANTHAN P | 7376252IT317 | Digital twin, dashboard, MQTT messaging, simulation scenarios |
 | LAKSHITHA S | 7376241EE141 | Signal driver board, conflict monitor, fail-safe circuits, power |
 | RITHANYA R B | 7376241EC275 | Central controller firmware, density-based green timing |
-
-## How to Run
-To be added
